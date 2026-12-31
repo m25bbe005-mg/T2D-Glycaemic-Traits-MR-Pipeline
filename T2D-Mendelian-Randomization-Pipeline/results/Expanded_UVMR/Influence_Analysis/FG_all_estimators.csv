@@ -1,0 +1,6 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait,analysis
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Inverse variance weighted,74,1.780261666947527,0.27043812298485237,4.6142206230779535e-11,FG,All harmonised SNPs
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Weighted median,74,1.1637287433581631,0.09953290137123762,1.402140120415097e-31,FG,All harmonised SNPs
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,MR Egger,74,0.8427756899109166,0.4774684767151946,0.0817887430111953,FG,All harmonised SNPs
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Simple mode,74,1.581820474166463,0.41300365704655656,2.6864219319072593e-4,FG,All harmonised SNPs
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Weighted mode,74,0.9350260677993738,0.10590717137071277,3.901919197428218e-13,FG,All harmonised SNPs

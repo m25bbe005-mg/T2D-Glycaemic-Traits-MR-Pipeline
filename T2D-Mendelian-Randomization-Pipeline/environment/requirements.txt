@@ -1,0 +1,18 @@
+# ==========================================
+# R ENVIRONMENT
+# ==========================================
+
+# Operating System: Ubuntu 22.04.5 LTS
+# R Version: 4.5.3
+# Conda Environment: mr_env
+
+# ==========================================
+# REQUIRED R PACKAGES AND VERIFIED VERSIONS
+# ==========================================
+
+data.table 1.18.4
+dplyr 1.2.1
+MVMR 0.4.9
+TwoSampleMR 0.7.9
+openxlsx 4.2.9
+readr 2.2.0

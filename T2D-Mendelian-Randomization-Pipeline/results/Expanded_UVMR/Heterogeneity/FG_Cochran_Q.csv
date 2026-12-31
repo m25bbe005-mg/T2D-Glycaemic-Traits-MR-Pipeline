@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval,trait
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Inverse variance weighted,3518.587591746598,73,0,FG
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,MR Egger,3267.8768500647884,72,0,FG

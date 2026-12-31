@@ -1,0 +1,6 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait,analysis
+iISPcJ,7uiS2w,outcome,exposure,Inverse variance weighted,11,0.9110714385515012,0.42677944124080214,0.03278066540564508,Glu2h,All harmonised SNPs
+iISPcJ,7uiS2w,outcome,exposure,Weighted median,11,0.43917656049045906,0.07766762648938773,1.5624242222717512e-8,Glu2h,All harmonised SNPs
+iISPcJ,7uiS2w,outcome,exposure,MR Egger,11,1.6922870454181895,1.4382253632523034,0.26951743543199524,Glu2h,All harmonised SNPs
+iISPcJ,7uiS2w,outcome,exposure,Simple mode,11,0.8476491797918686,0.11136777830035959,1.816601197150332e-5,Glu2h,All harmonised SNPs
+iISPcJ,7uiS2w,outcome,exposure,Weighted mode,11,0.5106113959475782,0.09140062636200946,2.3199350364336565e-4,Glu2h,All harmonised SNPs

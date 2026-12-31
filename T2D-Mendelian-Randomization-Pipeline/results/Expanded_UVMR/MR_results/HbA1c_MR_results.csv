@@ -1,0 +1,4 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Inverse variance weighted,80,1.258995364428039,0.3615175149022664,4.967007274181482e-4,HbA1c
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Weighted median,80,0.2730831451623804,0.09993910926739749,0.006285657056502982,HbA1c
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,MR Egger,80,0.010625503151154835,0.6547832732029272,0.9870943241341115,HbA1c

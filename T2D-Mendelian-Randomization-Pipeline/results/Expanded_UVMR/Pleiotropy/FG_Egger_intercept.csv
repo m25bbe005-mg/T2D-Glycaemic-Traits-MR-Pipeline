@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval,trait
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,0.02504815496671042,0.010657512810042659,0.021502765011813127,FG

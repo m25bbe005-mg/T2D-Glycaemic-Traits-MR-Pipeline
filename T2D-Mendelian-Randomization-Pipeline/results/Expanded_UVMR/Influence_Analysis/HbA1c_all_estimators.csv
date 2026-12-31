@@ -1,0 +1,6 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait,analysis
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Inverse variance weighted,80,1.258995364428039,0.3615175149022664,4.967007274181482e-4,HbA1c,All harmonised SNPs
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Weighted median,80,0.2730831451623804,0.10333279892463633,0.008223481174877156,HbA1c,All harmonised SNPs
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,MR Egger,80,0.010625503151154835,0.6547832732029272,0.9870943241341115,HbA1c,All harmonised SNPs
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Simple mode,80,0.14970420640892224,0.15250954783420512,0.32929091104335784,HbA1c,All harmonised SNPs
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Weighted mode,80,0.20613538177956725,0.08014563973109111,0.011985546322125881,HbA1c,All harmonised SNPs

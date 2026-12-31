@@ -1,0 +1,6 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait,analysis
+mMzLNF,N1A1aq,outcome,exposure,Inverse variance weighted,39,1.567163049477103,0.6775449585428814,0.020722512523180397,FI,All harmonised SNPs
+mMzLNF,N1A1aq,outcome,exposure,Weighted median,39,2.4942684667727573,0.21252758516333695,8.312844891176948e-32,FI,All harmonised SNPs
+mMzLNF,N1A1aq,outcome,exposure,MR Egger,39,5.273925495822127,2.25029905021071,0.024577463190009096,FI,All harmonised SNPs
+mMzLNF,N1A1aq,outcome,exposure,Simple mode,39,2.9295216332243648,0.2570145749312989,7.956023732906855e-14,FI,All harmonised SNPs
+mMzLNF,N1A1aq,outcome,exposure,Weighted mode,39,2.9295216332243648,0.23871882846424164,8.630200875445356e-15,FI,All harmonised SNPs

@@ -1,0 +1,4 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait
+iISPcJ,7uiS2w,outcome,exposure,Inverse variance weighted,11,0.9110714385515012,0.42677944124080214,0.03278066540564508,Glu2h
+iISPcJ,7uiS2w,outcome,exposure,Weighted median,11,0.43917656049045906,0.07651017570241798,9.461700274598975e-9,Glu2h
+iISPcJ,7uiS2w,outcome,exposure,MR Egger,11,1.6922870454181895,1.4382253632523034,0.26951743543199524,Glu2h

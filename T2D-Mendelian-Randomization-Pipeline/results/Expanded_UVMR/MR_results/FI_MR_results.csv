@@ -1,0 +1,4 @@
+id.exposure,id.outcome,outcome,exposure,method,nsnp,b,se,pval,trait
+mMzLNF,N1A1aq,outcome,exposure,Inverse variance weighted,39,1.567163049477103,0.6775449585428814,0.020722512523180397,FI
+mMzLNF,N1A1aq,outcome,exposure,Weighted median,39,2.4942684667727573,0.19479308937297063,1.5430681786293694e-37,FI
+mMzLNF,N1A1aq,outcome,exposure,MR Egger,39,5.273925495822127,2.25029905021071,0.024577463190009096,FI

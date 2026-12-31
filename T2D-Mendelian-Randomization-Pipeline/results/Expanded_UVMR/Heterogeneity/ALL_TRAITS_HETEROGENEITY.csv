@@ -1,0 +1,9 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval,trait
+mMzLNF,N1A1aq,outcome,exposure,Inverse variance weighted,2990.265358662182,38,0,FI
+mMzLNF,N1A1aq,outcome,exposure,MR Egger,2768.12061550495,37,0,FI
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,Inverse variance weighted,3518.587591746598,73,0,FG
+FG_MAGIC_EUR,T2D_DIAMANTE_EUR,Type 2 diabetes,Fasting glucose,MR Egger,3267.8768500647884,72,0,FG
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Inverse variance weighted,3562.0153495883965,79,0,HbA1c
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,MR Egger,3342.698429718426,78,0,HbA1c
+iISPcJ,7uiS2w,outcome,exposure,Inverse variance weighted,1781.0673742965912,10,0,Glu2h
+iISPcJ,7uiS2w,outcome,exposure,MR Egger,1718.8437535414519,9,0,Glu2h

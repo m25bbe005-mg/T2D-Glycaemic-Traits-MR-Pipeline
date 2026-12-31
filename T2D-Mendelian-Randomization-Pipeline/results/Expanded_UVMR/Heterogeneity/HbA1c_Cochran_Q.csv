@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval,trait
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,Inverse variance weighted,3562.0153495883965,79,0,HbA1c
+vYsIuI,tZQgBG,Type 2 diabetes,HbA1c,MR Egger,3342.698429718426,78,0,HbA1c

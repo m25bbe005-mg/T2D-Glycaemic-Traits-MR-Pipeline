@@ -1,0 +1,5 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p","Trait"
+"exposure","outcome","mMzLNF","N1A1aq",NA,"All",1.5671630494771,0.677544958542881,0.0207225125231804,"FI"
+"Fasting glucose","Type 2 diabetes","FG_MAGIC_EUR","T2D_DIAMANTE_EUR",NA,"All",1.78026166694753,0.270438122984852,4.61422062307795e-11,"FG"
+"HbA1c","Type 2 diabetes","vYsIuI","tZQgBG",NA,"All",1.25899536442804,0.361517514902266,0.000496700727418148,"HbA1c"
+"exposure","outcome","iISPcJ","7uiS2w",NA,"All",0.911071438551501,0.426779441240802,0.0327806654056451,"Glu2h"
